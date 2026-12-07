@@ -1,0 +1,25 @@
+# Backend
+fastapi 
+uvicorn
+gunicorn
+python-multipart
+
+# Database
+qdrant_client
+meilisearch
+pymilvus>=2.4,<2.5
+
+# Host Model
+# BGE-VL composed image + text retrieval requires Sentence Transformers 5.4+.
+sentence-transformers[image]>=5.4.0
+huggingface
+ 
+# Download database
+kaggle
+
+# Enhance
+langchain_groq
+langchain_openai
+googletrans
+langdetect
+pillow

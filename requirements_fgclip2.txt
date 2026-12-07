@@ -1,0 +1,13 @@
+# FG-CLIP 2 worker (host_fgclip2). Dedicated conda env — not the backend env.
+# Pin set for image/CUDA 12.1 + FG-CLIP 2 (config written with transformers 4.57.x).
+# transformers 5.x requires torch>=2.5 and will disable torch 2.4 → NameError.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.4.1
+torchvision==0.19.1
+transformers>=4.51.0,<4.58
+numpy>=1.24,<2
+fastapi
+uvicorn
+python-multipart
+pillow
+qdrant_client
